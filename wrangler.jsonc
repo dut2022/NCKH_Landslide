@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nckh-landslide",
+  "compatibility_date": "2026-12-17",
+  "assets": {
+    "directory": "."
+  },
+  "routes": [
+    {
+      "pattern": "landsite.thieen.id.vn",
+      "custom_domain": true
+    }
+  ]
+}

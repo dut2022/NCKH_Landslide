@@ -1,0 +1,7 @@
+.git
+.wrangler
+README.md
+requirements.txt
+streamlit_app.py
+wrangler.jsonc
+.assetsignore
